@@ -37,6 +37,4 @@
 - VPN disconnected (real IP)  
 - Extensions page  
 
----
 
-## 📂 Repository Structure
