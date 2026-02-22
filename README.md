@@ -1,40 +1,67 @@
 # CyberSecurity-Task8
-# 🚀 Cyber Security Internship – Task 8
+## 🚀 Cyber Security Internship – Task 8
 
-### Task: Identify and Remove Suspicious Browser Extensions + VPN Hands-On
+### Task Objective
+The objective of this task was to gain practical hands-on experience with Virtual Private Networks (VPNs) and improve browser security by identifying and evaluating installed browser extensions for potential risks.
 
 ---
 
 ## 🔐 Part 1: VPN Hands-On (ProtonVPN Free)
 
-- Installed **ProtonVPN Free** on my device.
-- Successfully logged in and connected to a VPN server.
-- Verified IP address change using [whatismyipaddress.com].
-- Compared IP and speed before and after VPN connection.
-- Screenshots attached in the `screenshots/` folder.
+### Setup and Configuration
+- Installed **ProtonVPN (Free Version)** on the system.
+- Successfully logged in and connected to a secure VPN server.
+- Established an encrypted tunnel between the device and the VPN server.
+
+### Verification Process
+- Verified public IP address before and after VPN connection using **whatismyipaddress.com**.
+- Confirmed successful IP masking after connecting to the VPN.
+- Compared browsing speed and connectivity performance before and after enabling the VPN.
+
+### Observations
+- Public IP address changed after VPN activation, confirming traffic routing through the VPN server.
+- Slight variation in internet speed was observed due to encryption overhead and server distance.
+- Network traffic became encrypted, improving browsing privacy and security.
 
 ---
 
-## 🧩 Part 2: Browser Extensions Check
+## 🧩 Part 2: Browser Extensions Security Check
 
-- Opened extensions manager (chrome://extensions/).
-- Carefully checked all installed extensions.
-- ✅ No suspicious or untrusted extensions were found.
-- Therefore, no removal was needed.
-- Screenshot of extensions page attached for proof.
+### Inspection Procedure
+- Opened Chrome Extensions Manager (`chrome://extensions/`).
+- Reviewed all installed extensions individually.
+- Checked permissions, developer authenticity, and necessity of each extension.
+
+### Results
+- ✅ No suspicious or untrusted extensions were identified.
+- All installed extensions were verified as legitimate and necessary.
+- No extensions required removal.
+
+### Security Importance
+Regular auditing of browser extensions helps prevent:
+- Spyware and tracking extensions
+- Adware and malicious scripts
+- Unauthorized data collection
 
 ---
 
 ## 📌 Key Learnings
-- **VPNs** encrypt traffic, mask IP addresses, and improve privacy.  
-- VPNs **cannot guarantee full anonymity** but are a strong privacy tool.  
-- **Browser hygiene** (checking/removing extensions) is essential to prevent spyware/adware.  
+- **VPNs** encrypt internet traffic, hide the real IP address, and enhance online privacy.
+- VPNs improve security, especially when using public or untrusted networks.
+- VPNs do not guarantee complete anonymity but significantly improve privacy.
+- Periodic browser extension audits help maintain endpoint security.
+- Keeping only necessary and trusted extensions reduces the browser attack surface.
 
 ---
 
-## 📸 Screenshots Included
-- VPN connected (IP changed)  
-- VPN disconnected (real IP)  
-- Extensions page  
+## 📸 Evidence (Screenshots Included)
 
+The `screenshots/` directory contains:
+- VPN connected state (masked IP address)
+- VPN disconnected state (original IP address)
+- Browser extensions management page
 
+---
+
+## ✅ Conclusion
+This task provided practical understanding of VPN functionality and browser security assessment. It demonstrated how encrypted connections protect user traffic and highlighted the importance of maintaining secure browser configurations through regular extension reviews.
